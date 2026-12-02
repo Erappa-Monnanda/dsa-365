@@ -1,6 +1,6 @@
 # 365 Days of Data Structures & Algorithms
 
-[![Days Completed](https://img.shields.io/badge/DSA%20Progress-0%2F365-blue)](#progress-tracker)
+[![Days Completed](https://img.shields.io/badge/DSA%20Progress-1%2F365-blue)](#progress-tracker)
 [![Language](https://img.shields.io/badge/Language-Python-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![Status](https://img.shields.io/badge/Status-In%20Progress-orange)](#)
 
@@ -59,13 +59,13 @@ dsa-365/
 
 ## Progress tracker
 
-**Progress: 0 / 365 days**
+**Progress: 1 / 365 days**
 
 Add one row after completing each problem. Link the solution file in the final column.
 
 | Day | Date | Problem | Platform | Topic | Difficulty | Solution |
 |---:|---|---|---|---|---|---|
-|  |  |  |  |  |  |  |
+| 1 | 02-Dec-2026 | Number Classifier | Self Practice | Python Fundamentals | Easy | [View Solution](01-python-fundamentals/day-001-number-classifier.py) |
 |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |
