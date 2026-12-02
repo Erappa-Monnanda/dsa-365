@@ -65,7 +65,7 @@ Add one row after completing each problem. Link the solution file in the final c
 
 | Day | Date | Problem | Platform | Topic | Difficulty | Solution |
 |---:|---|---|---|---|---|---|
-| 1 | 02-Dec-2026 | Number Classifier | Self Practice | Python Fundamentals | Easy | [View Solution](01-python-fundamentals/day-001-number-classifier.py) |
+| 1 | 02-Dec-2026 | Number Classifier | Self Practice | Python Fundamentals | Easy | [Notes](01-python-fundamentals/day-001-number-classifier.md) · [Code](01-python-fundamentals/day-001-number-classifier.py) |
 |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |
