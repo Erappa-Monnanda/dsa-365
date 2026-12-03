@@ -1,6 +1,6 @@
 # 365 Days of Data Structures & Algorithms
 
-[![Days Completed](https://img.shields.io/badge/DSA%20Progress-1%2F365-blue)](#progress-tracker)
+[![Days Completed](https://img.shields.io/badge/DSA%20Progress-2%2F365-blue)](#progress-tracker)
 [![Language](https://img.shields.io/badge/Language-Python-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![Status](https://img.shields.io/badge/Status-In%20Progress-orange)](#)
 
@@ -59,14 +59,14 @@ dsa-365/
 
 ## Progress tracker
 
-**Progress: 1 / 365 days**
+**Progress: 2 / 365 days**
 
 Add one row after completing each problem. Link the solution file in the final column.
 
 | Day | Date | Problem | Platform | Topic | Difficulty | Solution |
 |---:|---|---|---|---|---|---|
 | 1 | 02-Dec-2026 | Number Classifier | Self Practice | Python Fundamentals | Easy | [Notes](01-python-fundamentals/day-001-number-classifier.md) · [Code](01-python-fundamentals/day-001-number-classifier.py) |
-|  |  |  |  |  |  |  |
+| 2 | 03-Dec-2026 | Sum Of Natural Numbers | Self Practice | Python Fundamentals | Easy | [Notes](01-python-fundamentals/day-002-sum-of-natural-numbers.md) · [Code](02-python-fundamentals/day-002-sum-of-natural-numbers.py) |
 |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |
